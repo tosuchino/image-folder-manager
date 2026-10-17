@@ -1,0 +1,15 @@
+[project]
+name = "image-folder-manager"
+version = "0.1.0"
+description = "Stateful workspace manager for reproducible ImageFolder datasets."
+readme = "README.md"
+authors = [{ name = "toshitaka uchino", email = "toshitaka.uchino@gmail.com" }]
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.14.0", "scikit-learn>=1.7.2"]
+
+[build-system]
+requires = ["uv_build>=0.9.18,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pyright>=1.1.414", "pytest>=9.1.1", "ruff>=0.17.8"]
