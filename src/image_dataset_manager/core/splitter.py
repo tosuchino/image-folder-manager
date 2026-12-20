@@ -6,9 +6,9 @@ from typing import cast
 
 from sklearn.model_selection import train_test_split
 
-from image_folder_manager.schemas.base import DatasetRole, ImageEntry
-from image_folder_manager.schemas.config import SplitConfig
-from image_folder_manager.schemas.source import (
+from image_dataset_manager.schemas.base import DatasetRole, ImageEntry
+from image_dataset_manager.schemas.config import SplitConfig
+from image_dataset_manager.schemas.source import (
     SourceDatasetEntry,
     SourceDatasetManifest,
 )

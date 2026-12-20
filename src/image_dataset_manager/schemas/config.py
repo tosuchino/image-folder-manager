@@ -3,14 +3,14 @@ from typing import Annotated, Self
 
 from pydantic import BaseModel, Field, field_serializer, field_validator
 
-from image_folder_manager.common.constants import (
+from image_dataset_manager.common.constants import (
     DEFAULT_IMAGE_EXTENSIONS,
     DEFAULT_SEED,
     DEFAULT_TEST_SIZE,
     DEFAULT_USAGE_SIZE,
     DEFAULT_VAL_SIZE,
 )
-from image_folder_manager.common.io import load_json, save_json
+from image_dataset_manager.common.io import load_json, save_json
 
 __all__ = [
     "DatasetConfig",

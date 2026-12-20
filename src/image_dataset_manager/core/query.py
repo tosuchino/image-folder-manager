@@ -6,15 +6,15 @@ from typing import Annotated
 
 from pydantic import BaseModel, Field
 
-from image_folder_manager.schemas.base import (
+from image_dataset_manager.schemas.base import (
     DatasetRole,
     ImageEntry,
 )
-from image_folder_manager.schemas.role import (
+from image_dataset_manager.schemas.role import (
     RoleDatasetEntry,
     RoleDatasetManifest,
 )
-from image_folder_manager.schemas.source import SourceDatasetManifest
+from image_dataset_manager.schemas.source import SourceDatasetManifest
 
 __all__ = [
     "RoleSummary",

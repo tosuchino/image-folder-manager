@@ -2,13 +2,13 @@ from typing import Annotated
 
 from pydantic import Field
 
-from image_folder_manager.common.utils import get_current_time
-from image_folder_manager.schemas.base import (
+from image_dataset_manager.common.utils import get_current_time
+from image_dataset_manager.schemas.base import (
     BaseDatasetEntry,
     BaseDatasetManifest,
     DatasetRole,
 )
-from image_folder_manager.schemas.config import SplitConfig
+from image_dataset_manager.schemas.config import SplitConfig
 
 __all__ = [
     "SourceDatasetEntry",

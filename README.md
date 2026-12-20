@@ -1,6 +1,6 @@
-# image-folder-manager
+# image-dataset-manager
 
-`image-folder-manager` is a stateful workspace manager for reproducible `ImageFolder` (`root/class_name/image.ext`) datasets. It manages scanning, role splitting (`train` / `val` / `test`), label consistency, and workspace locking through a single orchestrator class: `DatasetManager`.
+`image-dataset-manager` is a stateful workspace manager for reproducible `ImageFolder` (`root/class_name/image.ext`) datasets. It manages scanning, role splitting (`train` / `val` / `test`), label consistency, and workspace locking through a single orchestrator class: `DatasetManager`.
 
 ## Features (v0.1.0)
 
@@ -30,7 +30,7 @@
 ## Installation
 
 ```sh
-uv add image-folder-manager
+uv add image-dataset-manager
 ```
 
 For local development:
@@ -42,7 +42,7 @@ uv sync --group dev
 ## Quick start
 
 ```python
-from image_folder_manager import DatasetManager, DatasetRole, SplitConfig
+from image_dataset_manager import DatasetManager, DatasetRole, SplitConfig
 
 # 1. Initialize a new workspace
 manager = DatasetManager.initialize(

@@ -10,8 +10,8 @@ from pydantic import (
     model_serializer,
 )
 
-from image_folder_manager.common.io import load_json, save_json
-from image_folder_manager.common.utils import generate_dataset_id
+from image_dataset_manager.common.io import load_json, save_json
+from image_dataset_manager.common.utils import generate_dataset_id
 
 __all__ = [
     "BaseDatasetEntry",

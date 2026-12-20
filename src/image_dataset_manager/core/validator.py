@@ -3,8 +3,8 @@ from typing import Annotated
 
 from pydantic import BaseModel, Field
 
-from image_folder_manager.schemas.role import RoleDatasetManifest
-from image_folder_manager.schemas.source import SourceDatasetManifest
+from image_dataset_manager.schemas.role import RoleDatasetManifest
+from image_dataset_manager.schemas.source import SourceDatasetManifest
 
 __all__ = [
     "DatasetValidationResult",

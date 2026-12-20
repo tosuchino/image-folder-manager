@@ -1,5 +1,5 @@
 [project]
-name = "image-folder-manager"
+name = "image-dataset-manager"
 version = "0.1.0"
 description = "Stateful workspace manager for reproducible ImageFolder datasets."
 readme = "README.md"

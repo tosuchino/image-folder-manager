@@ -5,8 +5,8 @@ from typing import Annotated
 
 from pydantic import BaseModel, Field
 
-from image_folder_manager.common.constants import DEFAULT_IMAGE_EXTENSIONS
-from image_folder_manager.schemas.base import ImageEntry
+from image_dataset_manager.common.constants import DEFAULT_IMAGE_EXTENSIONS
+from image_dataset_manager.schemas.base import ImageEntry
 
 __all__ = ["ScanResult", "scan_dataset_folder", "scan_labels"]
 

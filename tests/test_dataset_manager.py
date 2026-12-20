@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 from pydantic import ValidationError
 
-from image_folder_manager.api.dataset import (
+from image_dataset_manager.api.dataset import (
     DatasetConfig,
     DatasetManager,
     DatasetRole,

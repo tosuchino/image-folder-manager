@@ -2,7 +2,7 @@ from typing import Annotated
 
 from pydantic import Field
 
-from image_folder_manager.schemas.base import (
+from image_dataset_manager.schemas.base import (
     BaseDatasetEntry,
     BaseDatasetManifest,
     DatasetRole,

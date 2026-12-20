@@ -34,7 +34,7 @@ wheels = [
 ]
 
 [[package]]
-name = "image-folder-manager"
+name = "image-dataset-manager"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [

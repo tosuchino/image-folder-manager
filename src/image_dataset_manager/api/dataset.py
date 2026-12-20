@@ -2,7 +2,7 @@ from collections.abc import Collection
 from pathlib import Path
 from typing import Self
 
-from image_folder_manager.common.constants import (
+from image_dataset_manager.common.constants import (
     CONFIG_FILENAME,
     DEFAULT_IMAGE_EXTENSIONS,
     MANIFESTS_DIRNAME,
@@ -11,22 +11,22 @@ from image_folder_manager.common.constants import (
     TRAIN_MANIFEST_FILENAME,
     VAL_MANIFEST_FILENAME,
 )
-from image_folder_manager.core.query import (
+from image_dataset_manager.core.query import (
     RoleSummary,
     build_role_manifest,
     build_role_summary,
     export_samples_to_csv,
 )
-from image_folder_manager.core.scanner import scan_dataset_folder
-from image_folder_manager.core.splitter import split_source_manifest
-from image_folder_manager.core.validator import (
+from image_dataset_manager.core.scanner import scan_dataset_folder
+from image_dataset_manager.core.splitter import split_source_manifest
+from image_dataset_manager.core.validator import (
     DatasetValidationResult,
     validate_datasets,
 )
-from image_folder_manager.schemas.base import DatasetRole
-from image_folder_manager.schemas.config import DatasetConfig, SplitConfig
-from image_folder_manager.schemas.role import RoleDatasetManifest
-from image_folder_manager.schemas.source import (
+from image_dataset_manager.schemas.base import DatasetRole
+from image_dataset_manager.schemas.config import DatasetConfig, SplitConfig
+from image_dataset_manager.schemas.role import RoleDatasetManifest
+from image_dataset_manager.schemas.source import (
     SourceDatasetEntry,
     SourceDatasetManifest,
 )
